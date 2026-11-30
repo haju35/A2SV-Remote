@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0032-longest-valid-parentheses](https://github.com/haju35/A2SV-Remote/tree/master/0032-longest-valid-parentheses) |
 | [0038-count-and-say](https://github.com/haju35/A2SV-Remote/tree/master/0038-count-and-say) |
 | [0043-multiply-strings](https://github.com/haju35/A2SV-Remote/tree/master/0043-multiply-strings) |
+| [0044-wildcard-matching](https://github.com/haju35/A2SV-Remote/tree/master/0044-wildcard-matching) |
 | [0049-group-anagrams](https://github.com/haju35/A2SV-Remote/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/haju35/A2SV-Remote/tree/master/0058-length-of-last-word) |
 | [0071-simplify-path](https://github.com/haju35/A2SV-Remote/tree/master/0071-simplify-path) |
@@ -356,6 +357,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/haju35/A2SV-Remote/tree/master/0011-container-with-most-water) |
+| [0044-wildcard-matching](https://github.com/haju35/A2SV-Remote/tree/master/0044-wildcard-matching) |
 | [0179-largest-number](https://github.com/haju35/A2SV-Remote/tree/master/0179-largest-number) |
 | [0334-increasing-triplet-subsequence](https://github.com/haju35/A2SV-Remote/tree/master/0334-increasing-triplet-subsequence) |
 | [0455-assign-cookies](https://github.com/haju35/A2SV-Remote/tree/master/0455-assign-cookies) |
@@ -436,6 +438,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/haju35/A2SV-Remote/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/haju35/A2SV-Remote/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/haju35/A2SV-Remote/tree/master/0042-trapping-rain-water) |
+| [0044-wildcard-matching](https://github.com/haju35/A2SV-Remote/tree/master/0044-wildcard-matching) |
 | [0053-maximum-subarray](https://github.com/haju35/A2SV-Remote/tree/master/0053-maximum-subarray) |
 | [0085-maximal-rectangle](https://github.com/haju35/A2SV-Remote/tree/master/0085-maximal-rectangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/haju35/A2SV-Remote/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -492,6 +495,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/haju35/A2SV-Remote/tree/master/0002-add-two-numbers) |
 | [0021-merge-two-sorted-lists](https://github.com/haju35/A2SV-Remote/tree/master/0021-merge-two-sorted-lists) |
 | [0024-swap-nodes-in-pairs](https://github.com/haju35/A2SV-Remote/tree/master/0024-swap-nodes-in-pairs) |
+| [0044-wildcard-matching](https://github.com/haju35/A2SV-Remote/tree/master/0044-wildcard-matching) |
 | [0060-permutation-sequence](https://github.com/haju35/A2SV-Remote/tree/master/0060-permutation-sequence) |
 | [0231-power-of-two](https://github.com/haju35/A2SV-Remote/tree/master/0231-power-of-two) |
 | [0342-power-of-four](https://github.com/haju35/A2SV-Remote/tree/master/0342-power-of-four) |
