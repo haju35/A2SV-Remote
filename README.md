@@ -174,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2265-partition-array-according-to-given-pivot](https://github.com/haju35/A2SV-Remote/tree/master/2265-partition-array-according-to-given-pivot) |
 | [2442-number-of-arithmetic-triplets](https://github.com/haju35/A2SV-Remote/tree/master/2442-number-of-arithmetic-triplets) |
 | [3042-count-prefix-and-suffix-pairs-i](https://github.com/haju35/A2SV-Remote/tree/master/3042-count-prefix-and-suffix-pairs-i) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/haju35/A2SV-Remote/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Hash Table
 |  |
 | ------- |
@@ -417,6 +418,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/haju35/A2SV-Remote/tree/master/0238-product-of-array-except-self) |
 | [0724-find-pivot-index](https://github.com/haju35/A2SV-Remote/tree/master/0724-find-pivot-index) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/haju35/A2SV-Remote/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Matrix
 |  |
 | ------- |
@@ -457,6 +459,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0140-word-break-ii](https://github.com/haju35/A2SV-Remote/tree/master/0140-word-break-ii) |
 | [0392-is-subsequence](https://github.com/haju35/A2SV-Remote/tree/master/0392-is-subsequence) |
 | [1402-reducing-dishes](https://github.com/haju35/A2SV-Remote/tree/master/1402-reducing-dishes) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/haju35/A2SV-Remote/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Sliding Window
 |  |
 | ------- |
@@ -656,4 +659,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0218-the-skyline-problem](https://github.com/haju35/A2SV-Remote/tree/master/0218-the-skyline-problem) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/haju35/A2SV-Remote/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
