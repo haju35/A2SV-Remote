@@ -134,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/haju35/A2SV-Remote/tree/master/0217-contains-duplicate) |
 | [0218-the-skyline-problem](https://github.com/haju35/A2SV-Remote/tree/master/0218-the-skyline-problem) |
 | [0219-contains-duplicate-ii](https://github.com/haju35/A2SV-Remote/tree/master/0219-contains-duplicate-ii) |
+| [0220-contains-duplicate-iii](https://github.com/haju35/A2SV-Remote/tree/master/0220-contains-duplicate-iii) |
 | [0228-summary-ranges](https://github.com/haju35/A2SV-Remote/tree/master/0228-summary-ranges) |
 | [0238-product-of-array-except-self](https://github.com/haju35/A2SV-Remote/tree/master/0238-product-of-array-except-self) |
 | [0239-sliding-window-maximum](https://github.com/haju35/A2SV-Remote/tree/master/0239-sliding-window-maximum) |
@@ -345,6 +346,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/haju35/A2SV-Remote/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/haju35/A2SV-Remote/tree/master/0217-contains-duplicate) |
 | [0218-the-skyline-problem](https://github.com/haju35/A2SV-Remote/tree/master/0218-the-skyline-problem) |
+| [0220-contains-duplicate-iii](https://github.com/haju35/A2SV-Remote/tree/master/0220-contains-duplicate-iii) |
 | [0242-valid-anagram](https://github.com/haju35/A2SV-Remote/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/haju35/A2SV-Remote/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/haju35/A2SV-Remote/tree/master/0349-intersection-of-two-arrays) |
@@ -407,6 +409,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bucket Sort
 |  |
 | ------- |
+| [0220-contains-duplicate-iii](https://github.com/haju35/A2SV-Remote/tree/master/0220-contains-duplicate-iii) |
 | [0347-top-k-frequent-elements](https://github.com/haju35/A2SV-Remote/tree/master/0347-top-k-frequent-elements) |
 ## Quickselect
 |  |
@@ -468,6 +471,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0076-minimum-window-substring](https://github.com/haju35/A2SV-Remote/tree/master/0076-minimum-window-substring) |
 | [0187-repeated-dna-sequences](https://github.com/haju35/A2SV-Remote/tree/master/0187-repeated-dna-sequences) |
 | [0219-contains-duplicate-ii](https://github.com/haju35/A2SV-Remote/tree/master/0219-contains-duplicate-ii) |
+| [0220-contains-duplicate-iii](https://github.com/haju35/A2SV-Remote/tree/master/0220-contains-duplicate-iii) |
 | [0239-sliding-window-maximum](https://github.com/haju35/A2SV-Remote/tree/master/0239-sliding-window-maximum) |
 | [0424-longest-repeating-character-replacement](https://github.com/haju35/A2SV-Remote/tree/master/0424-longest-repeating-character-replacement) |
 | [0567-permutation-in-string](https://github.com/haju35/A2SV-Remote/tree/master/0567-permutation-in-string) |
@@ -659,6 +663,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0218-the-skyline-problem](https://github.com/haju35/A2SV-Remote/tree/master/0218-the-skyline-problem) |
+| [0220-contains-duplicate-iii](https://github.com/haju35/A2SV-Remote/tree/master/0220-contains-duplicate-iii) |
 ## Li Chao Tree
 |  |
 | ------- |
