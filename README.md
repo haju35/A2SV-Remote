@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0043-multiply-strings](https://github.com/haju35/A2SV-Remote/tree/master/0043-multiply-strings) |
 | [0060-permutation-sequence](https://github.com/haju35/A2SV-Remote/tree/master/0060-permutation-sequence) |
 | [0069-sqrtx](https://github.com/haju35/A2SV-Remote/tree/master/0069-sqrtx) |
+| [0096-unique-binary-search-trees](https://github.com/haju35/A2SV-Remote/tree/master/0096-unique-binary-search-trees) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/haju35/A2SV-Remote/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0168-excel-sheet-column-title](https://github.com/haju35/A2SV-Remote/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/haju35/A2SV-Remote/tree/master/0171-excel-sheet-column-number) |
@@ -458,6 +459,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0044-wildcard-matching](https://github.com/haju35/A2SV-Remote/tree/master/0044-wildcard-matching) |
 | [0053-maximum-subarray](https://github.com/haju35/A2SV-Remote/tree/master/0053-maximum-subarray) |
 | [0085-maximal-rectangle](https://github.com/haju35/A2SV-Remote/tree/master/0085-maximal-rectangle) |
+| [0096-unique-binary-search-trees](https://github.com/haju35/A2SV-Remote/tree/master/0096-unique-binary-search-trees) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/haju35/A2SV-Remote/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0140-word-break-ii](https://github.com/haju35/A2SV-Remote/tree/master/0140-word-break-ii) |
 | [0392-is-subsequence](https://github.com/haju35/A2SV-Remote/tree/master/0392-is-subsequence) |
@@ -522,6 +524,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Tree
 |  |
 | ------- |
+| [0096-unique-binary-search-trees](https://github.com/haju35/A2SV-Remote/tree/master/0096-unique-binary-search-trees) |
 | [0100-same-tree](https://github.com/haju35/A2SV-Remote/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/haju35/A2SV-Remote/tree/master/0101-symmetric-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/haju35/A2SV-Remote/tree/master/0104-maximum-depth-of-binary-tree) |
@@ -564,6 +567,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Tree
 |  |
 | ------- |
+| [0096-unique-binary-search-trees](https://github.com/haju35/A2SV-Remote/tree/master/0096-unique-binary-search-trees) |
 | [0100-same-tree](https://github.com/haju35/A2SV-Remote/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/haju35/A2SV-Remote/tree/master/0101-symmetric-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/haju35/A2SV-Remote/tree/master/0104-maximum-depth-of-binary-tree) |
@@ -668,4 +672,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/haju35/A2SV-Remote/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0096-unique-binary-search-trees](https://github.com/haju35/A2SV-Remote/tree/master/0096-unique-binary-search-trees) |
 <!---LeetCode Topics End-->
