@@ -305,6 +305,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/haju35/A2SV-Remote/tree/master/0002-add-two-numbers) |
 | [0021-merge-two-sorted-lists](https://github.com/haju35/A2SV-Remote/tree/master/0021-merge-two-sorted-lists) |
+| [0023-merge-k-sorted-lists](https://github.com/haju35/A2SV-Remote/tree/master/0023-merge-k-sorted-lists) |
 | [0024-swap-nodes-in-pairs](https://github.com/haju35/A2SV-Remote/tree/master/0024-swap-nodes-in-pairs) |
 | [0025-reverse-nodes-in-k-group](https://github.com/haju35/A2SV-Remote/tree/master/0025-reverse-nodes-in-k-group) |
 | [0061-rotate-list](https://github.com/haju35/A2SV-Remote/tree/master/0061-rotate-list) |
@@ -394,6 +395,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Divide and Conquer
 |  |
 | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/haju35/A2SV-Remote/tree/master/0023-merge-k-sorted-lists) |
 | [0053-maximum-subarray](https://github.com/haju35/A2SV-Remote/tree/master/0053-maximum-subarray) |
 | [0148-sort-list](https://github.com/haju35/A2SV-Remote/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/haju35/A2SV-Remote/tree/master/0169-majority-element) |
@@ -403,6 +405,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/haju35/A2SV-Remote/tree/master/0023-merge-k-sorted-lists) |
 | [0215-kth-largest-element-in-an-array](https://github.com/haju35/A2SV-Remote/tree/master/0215-kth-largest-element-in-an-array) |
 | [0218-the-skyline-problem](https://github.com/haju35/A2SV-Remote/tree/master/0218-the-skyline-problem) |
 | [0239-sliding-window-maximum](https://github.com/haju35/A2SV-Remote/tree/master/0239-sliding-window-maximum) |
@@ -583,6 +586,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Merge Sort
 |  |
 | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/haju35/A2SV-Remote/tree/master/0023-merge-k-sorted-lists) |
 | [0148-sort-list](https://github.com/haju35/A2SV-Remote/tree/master/0148-sort-list) |
 ## Hash Function
 |  |
@@ -676,4 +680,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0096-unique-binary-search-trees](https://github.com/haju35/A2SV-Remote/tree/master/0096-unique-binary-search-trees) |
+## Tournament Sort
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/haju35/A2SV-Remote/tree/master/0023-merge-k-sorted-lists) |
 <!---LeetCode Topics End-->
